@@ -1,0 +1,6 @@
+{
+  "name": "QRMortgageCalculator - QRMC",
+  "description": "Instant mortgage payment estimator with interactive sliders, annual and monthly amortization schedules, side-by-side loan comparison, and shareable QR code links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
